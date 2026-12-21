@@ -1,0 +1,9 @@
+
+# Original dataset and large cleaned results
+data/
+results/
+
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
