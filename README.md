@@ -433,14 +433,14 @@ L'étude est observationnelle et descriptive. Une corrélation ne prouve pas qu'
 
 Le tableau doit être adapté à la composition réelle du groupe. Le modèle de consigne fourni comporte cinq membres ; si le groupe compte quatre personnes, fusionner les tâches selon la répartition réellement effectuée et ne pas inventer de commits ou de Pull Requests.
 
-| Membre                  | Tâches | Commits | Pull Requests | Contribution précise |
+| Membre                  | Tâches|    Groupe 02 ISIL
                 
-| Djeralfia Aicha Yasmine | 1-3 | À compléter | À compléter | À compléter |
-| Fares rym               | 4-5 | À compléter | À compléter | À compléter |
-| Bounoua Widad           | 6-7 | À compléter | À compléter | À compléter |
-| Kremiai Hadjer          | 8-9 | À compléter | À compléter | À compléter |
+| Djeralfia Aicha Yasmine | 1-3 | 
+| Fares Rym               | 4-5 |
+| Bounoua Widad           | 6-7 | 
+| Kremiai Hadjer          | 8-9 |           
 
-**Lien du dépôt GitHub :** À compléter.
+**Lien du dépôt GitHub :** ( https://github.com/MyRe10/Yelp_Business_Group06 ).
 
 ## 14. Conclusion générale
 
